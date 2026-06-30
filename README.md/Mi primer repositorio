@@ -1,0 +1,553 @@
+# ============================================================
+# BLOQUE 1: Variables, Tipos de Datos y Operaciones Básicas
+# ============================================================
+
+# Ejercicio 1: Calculadora de IVA
+print("=" * 50)
+print("Ejercicio 1: Calculadora de IVA")
+print("=" * 50)
+precio = 250.00
+porcentaje_iva = 21
+monto_iva = precio * (porcentaje_iva / 100)
+precio_final = precio + monto_iva
+print(f"Precio base:    ${precio:.2f}")
+print(f"IVA ({porcentaje_iva}%):      ${monto_iva:.2f}")
+print(f"Precio final:   ${precio_final:.2f}")
+
+# -------------------------------------------------------
+
+# Ejercicio 2: Conversor de Edad a Días
+print("\n" + "=" * 50)
+print("Ejercicio 2: Conversor de Edad a Días")
+print("=" * 50)
+nombre = "Carlos"
+edad = 25
+dias_vividos = edad * 365
+print(f"Hola {nombre}, has vivido aproximadamente {dias_vividos} días.")
+
+# -------------------------------------------------------
+
+# Ejercicio 3: Intercambio de Valores
+print("\n" + "=" * 50)
+print("Ejercicio 3: Intercambio de Valores")
+print("=" * 50)
+a = 5
+b = 10
+print(f"Antes  →  a = {a},  b = {b}")
+a, b = b, a
+print(f"Después →  a = {a},  b = {b}")
+
+# -------------------------------------------------------
+
+# Ejercicio 4: Formateador de Direcciones
+print("\n" + "=" * 50)
+print("Ejercicio 4: Formateador de Direcciones")
+print("=" * 50)
+calle = "Av. Siempre Viva"
+numero_casa = 742
+ciudad = "Springfield"
+codigo_postal = "12345"
+etiqueta = f"{calle} #{numero_casa}, {ciudad} - CP {codigo_postal}"
+print(f"Etiqueta de envío: {etiqueta}")
+
+# -------------------------------------------------------
+
+# Ejercicio 5: Calculadora de Promedio Simple
+print("\n" + "=" * 50)
+print("Ejercicio 5: Calculadora de Promedio Simple")
+print("=" * 50)
+nota1 = 8.5
+nota2 = 7.0
+nota3 = 9.2
+promedio = (nota1 + nota2 + nota3) / 3
+print(f"Notas: {nota1}, {nota2}, {nota3}")
+print(f"Promedio: {round(promedio, 2)}")
+
+
+# ============================================================
+# BLOQUE 2: Estructuras Condicionales (if, elif, else)
+# ============================================================
+
+# Ejercicio 6: Control de Acceso por Edad
+print("\n" + "=" * 50)
+print("Ejercicio 6: Control de Acceso por Edad")
+print("=" * 50)
+edad_usuario = 70
+if edad_usuario < 18:
+    print("Acceso denegado.")
+elif 18 <= edad_usuario <= 65:
+    print("Acceso permitido.")
+else:
+    print("Acceso preferencial para adultos mayores.")
+
+# -------------------------------------------------------
+
+# Ejercicio 7: Clasificador de Números
+print("\n" + "=" * 50)
+print("Ejercicio 7: Clasificador de Números")
+print("=" * 50)
+numero = 8
+if numero == 0:
+    print("El número es: Cero")
+elif numero > 0 and numero % 2 == 0:
+    print("El número es: Positivo y Par")
+elif numero > 0 and numero % 2 != 0:
+    print("El número es: Positivo e Impar")
+else:
+    print("El número es: Negativo")
+
+# -------------------------------------------------------
+
+# Ejercicio 8: Simulador de Semáforo
+print("\n" + "=" * 50)
+print("Ejercicio 8: Simulador de Semáforo")
+print("=" * 50)
+color_semaforo = "Verde"
+if color_semaforo == "Verde":
+    print("Avanzar")
+elif color_semaforo == "Amarillo":
+    print("Frenar con precaución")
+elif color_semaforo == "Rojo":
+    print("Detenerse")
+else:
+    print("Semáforo averiado")
+
+# -------------------------------------------------------
+
+# Ejercicio 9: Cálculo de Descuentos por Compra
+print("\n" + "=" * 50)
+print("Ejercicio 9: Cálculo de Descuentos por Compra")
+print("=" * 50)
+monto_compra = 150.00
+if monto_compra > 100:
+    descuento = monto_compra * 0.15
+    total = monto_compra - descuento
+    print(f"Compra: ${monto_compra:.2f} → Descuento 15%: -${descuento:.2f} → Total: ${total:.2f}")
+else:
+    print(f"Sin descuento. Total a pagar: ${monto_compra:.2f}")
+
+# -------------------------------------------------------
+
+# Ejercicio 10: Determinador de Año Bisiesto
+print("\n" + "=" * 50)
+print("Ejercicio 10: Determinador de Año Bisiesto")
+print("=" * 50)
+anio = 2024
+if (anio % 4 == 0 and anio % 100 != 0) or (anio % 400 == 0):
+    print(f"El año {anio} ES bisiesto.")
+else:
+    print(f"El año {anio} NO es bisiesto.")
+
+
+# ============================================================
+# BLOQUE 3: Estructuras de Selección Moderna (match case)
+# ============================================================
+
+# Ejercicio 11: Calculadora Aritmética
+print("\n" + "=" * 50)
+print("Ejercicio 11: Calculadora Aritmética")
+print("=" * 50)
+num1 = 10
+num2 = 3
+operador = "/"
+match operador:
+    case "+":
+        resultado = num1 + num2
+    case "-":
+        resultado = num1 - num2
+    case "*":
+        resultado = num1 * num2
+    case "/":
+        resultado = num1 / num2 if num2 != 0 else "Error: división por cero"
+    case _:
+        resultado = "Operador no válido"
+print(f"{num1} {operador} {num2} = {resultado}")
+
+# -------------------------------------------------------
+
+# Ejercicio 12: Días de la Semana
+print("\n" + "=" * 50)
+print("Ejercicio 12: Días de la Semana")
+print("=" * 50)
+numero_dia = 5
+match numero_dia:
+    case 1:
+        dia = "Lunes"
+    case 2:
+        dia = "Martes"
+    case 3:
+        dia = "Miércoles"
+    case 4:
+        dia = "Jueves"
+    case 5:
+        dia = "Viernes"
+    case 6:
+        dia = "Sábado"
+    case 7:
+        dia = "Domingo"
+    case _:
+        dia = "Número fuera de rango (debe ser del 1 al 7)"
+print(f"Día {numero_dia}: {dia}")
+
+# -------------------------------------------------------
+
+# Ejercicio 13: Conversor de Temperatura
+print("\n" + "=" * 50)
+print("Ejercicio 13: Conversor de Temperatura")
+print("=" * 50)
+temperatura_celsius = 100  # Base: grados Celsius
+escala_destino = "F"
+match escala_destino:
+    case "C":
+        resultado_temp = temperatura_celsius
+        unidad = "°C"
+    case "F":
+        resultado_temp = (temperatura_celsius * 9 / 5) + 32
+        unidad = "°F"
+    case "K":
+        resultado_temp = temperatura_celsius + 273.15
+        unidad = "K"
+    case _:
+        resultado_temp = None
+        unidad = "Escala no reconocida"
+if resultado_temp is not None:
+    print(f"{temperatura_celsius}°C equivale a {resultado_temp:.2f} {unidad}")
+else:
+    print(unidad)
+
+# -------------------------------------------------------
+
+# Ejercicio 14: Identificador de Tipo de Archivo
+print("\n" + "=" * 50)
+print("Ejercicio 14: Identificador de Tipo de Archivo")
+print("=" * 50)
+extension = "mp3"
+match extension:
+    case "jpg" | "png" | "gif" | "bmp":
+        categoria = "Imagen"
+    case "mp3" | "wav" | "ogg":
+        categoria = "Audio"
+    case "pdf" | "docx" | "txt":
+        categoria = "Documento de texto"
+    case _:
+        categoria = "Desconocido"
+print(f"Extensión '.{extension}' → {categoria}")
+
+# -------------------------------------------------------
+
+# Ejercicio 15: Conversor de Calificaciones Numéricas
+print("\n" + "=" * 50)
+print("Ejercicio 15: Conversor de Calificaciones")
+print("=" * 50)
+nota = 4
+match nota:
+    case 1 | 2:
+        texto = "Insuficiente"
+    case 3:
+        texto = "Suficiente"
+    case 4:
+        texto = "Notable"
+    case 5:
+        texto = "Sobresaliente"
+    case _:
+        texto = "Nota no válida"
+print(f"Nota {nota} → {texto}")
+
+
+# ============================================================
+# BLOQUE 4: Creación y Uso de Funciones
+# ============================================================
+
+# Ejercicio 16: Función de Saludo Personalizado
+print("\n" + "=" * 50)
+print("Ejercicio 16: Saludo Personalizado")
+print("=" * 50)
+
+def saludar_usuario(nombre, hora_dia):
+    match hora_dia:
+        case "mañana":
+            saludo = "Buenos días"
+        case "tarde":
+            saludo = "Buenas tardes"
+        case "noche":
+            saludo = "Buenas noches"
+        case _:
+            saludo = "Hola"
+    return f"¡{saludo}, {nombre}!"
+
+print(saludar_usuario("Carlos", "mañana"))
+print(saludar_usuario("Ana", "tarde"))
+print(saludar_usuario("Luis", "noche"))
+
+# -------------------------------------------------------
+
+# Ejercicio 17: Función de Conversión de Moneda
+print("\n" + "=" * 50)
+print("Ejercicio 17: Conversor USD a EUR")
+print("=" * 50)
+
+def convertir_usd_a_eur(cantidad_usd, tasa_cambio):
+    return cantidad_usd * tasa_cambio
+
+resultado_eur = convertir_usd_a_eur(100, 0.92)
+print(f"$100.00 USD = €{resultado_eur:.2f} EUR (tasa: 0.92)")
+
+# -------------------------------------------------------
+
+# Ejercicio 18: Función Área de un Triángulo
+print("\n" + "=" * 50)
+print("Ejercicio 18: Área de un Triángulo")
+print("=" * 50)
+
+def calcular_area_triangulo(base, altura):
+    return (base * altura) / 2
+
+area = calcular_area_triangulo(8, 5)
+print(f"Base: 8, Altura: 5 → Área = {area}")
+
+# -------------------------------------------------------
+
+# Ejercicio 19: Función Máximo de Tres Números
+print("\n" + "=" * 50)
+print("Ejercicio 19: Máximo de Tres Números")
+print("=" * 50)
+
+def maximo_tres(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+print(f"Máximo de (3, 9, 6) = {maximo_tres(3, 9, 6)}")
+print(f"Máximo de (15, 7, 15) = {maximo_tres(15, 7, 15)}")
+
+# -------------------------------------------------------
+
+# Ejercicio 20: Función Verificadora de Contraseñas
+print("\n" + "=" * 50)
+print("Ejercicio 20: Validador de Contraseña")
+print("=" * 50)
+
+def validar_longitud_password(password):
+    return len(password) >= 8
+
+print(f"'abc123'    → Válida: {validar_longitud_password('abc123')}")
+print(f"'segura123' → Válida: {validar_longitud_password('segura123')}")
+
+
+# ============================================================
+# BLOQUE 5: Integración y Principios Básicos
+# ============================================================
+
+# Ejercicio 21: Sistema de Calificación Escolar
+print("\n" + "=" * 50)
+print("Ejercicio 21: Sistema de Calificación Escolar")
+print("=" * 50)
+
+def clasificar_nota(nota):
+    if nota < 60:
+        return "Reprobado"
+    elif nota <= 89:
+        return "Aprobado"
+    else:
+        return "Excelente"
+
+print(f"Nota 45 → {clasificar_nota(45)}")
+print(f"Nota 75 → {clasificar_nota(75)}")
+print(f"Nota 95 → {clasificar_nota(95)}")
+
+# -------------------------------------------------------
+
+# Ejercicio 22: Calculadora de IMC
+print("\n" + "=" * 50)
+print("Ejercicio 22: Calculadora de IMC")
+print("=" * 50)
+
+def calcular_imc(peso, estatura):
+    imc = peso / (estatura ** 2)
+    if imc < 18.5:
+        categoria = "Bajo peso"
+    elif imc < 25:
+        categoria = "Peso normal"
+    else:
+        categoria = "Sobrepeso"
+    return f"IMC: {imc:.2f} → {categoria}"
+
+print(calcular_imc(50, 1.70))
+print(calcular_imc(70, 1.70))
+print(calcular_imc(95, 1.70))
+
+# -------------------------------------------------------
+
+# Ejercicio 23: Validador de Triángulos
+print("\n" + "=" * 50)
+print("Ejercicio 23: Validador de Triángulos")
+print("=" * 50)
+
+def clasificar_triangulo(a, b, c):
+    if a + b <= c or a + c <= b or b + c <= a:
+        return "No forma un triángulo válido"
+    if a == b == c:
+        return "Equilátero"
+    elif a == b or b == c or a == c:
+        return "Isósceles"
+    else:
+        return "Escaleno"
+
+print(f"(5, 5, 5)  → {clasificar_triangulo(5, 5, 5)}")
+print(f"(5, 5, 8)  → {clasificar_triangulo(5, 5, 8)}")
+print(f"(3, 4, 5)  → {clasificar_triangulo(3, 4, 5)}")
+print(f"(1, 2, 10) → {clasificar_triangulo(1, 2, 10)}")
+
+# -------------------------------------------------------
+
+# Ejercicio 24: Calculadora de Tarifas de Estacionamiento
+print("\n" + "=" * 50)
+print("Ejercicio 24: Tarifas de Estacionamiento")
+print("=" * 50)
+
+def calcular_estacionamiento(horas):
+    if horas <= 2:
+        return horas * 2.00
+    else:
+        return (2 * 2.00) + ((horas - 2) * 1.50)
+
+print(f"1 hora   → ${calcular_estacionamiento(1):.2f}")
+print(f"2 horas  → ${calcular_estacionamiento(2):.2f}")
+print(f"5 horas  → ${calcular_estacionamiento(5):.2f}")
+
+# -------------------------------------------------------
+
+# Ejercicio 25: Simulador de Cajero Automático
+print("\n" + "=" * 50)
+print("Ejercicio 25: Cajero Automático")
+print("=" * 50)
+
+saldo_cuenta = 500.00
+
+def retirar_dinero(monto):
+    global saldo_cuenta
+    if monto % 10 != 0:
+        print(f"Error: el monto ${monto} no es múltiplo de 10.")
+    elif monto > saldo_cuenta:
+        print(f"Error: saldo insuficiente. Saldo actual: ${saldo_cuenta:.2f}")
+    else:
+        saldo_cuenta -= monto
+        print(f"Retiro de ${monto:.2f} exitoso. Nuevo saldo: ${saldo_cuenta:.2f}")
+
+retirar_dinero(150)
+retirar_dinero(25)
+retirar_dinero(400)
+
+
+# ============================================================
+# BLOQUE 6: Desafíos de Lógica Básica Combinada
+# ============================================================
+
+# Ejercicio 26: Determinador de Números Primos (del 1 al 10)
+print("\n" + "=" * 50)
+print("Ejercicio 26: Números Primos (1 al 10)")
+print("=" * 50)
+
+def es_primo(numero):
+    match numero:
+        case 2 | 3 | 5 | 7:
+            return f"{numero} → Primo"
+        case 1:
+            return f"{numero} → Ni primo ni compuesto"
+        case 4 | 6 | 8 | 9 | 10:
+            return f"{numero} → Compuesto"
+        case _:
+            return f"{numero} → Fuera del rango (1-10)"
+
+for n in range(1, 11):
+    print(es_primo(n))
+
+# -------------------------------------------------------
+
+# Ejercicio 27: Calculadora de Tarifas de Envío
+print("\n" + "=" * 50)
+print("Ejercicio 27: Tarifas de Envío")
+print("=" * 50)
+
+def calcular_envio(peso, zona):
+    match zona:
+        case "Norte":
+            tarifa = 5.00 if peso <= 5 else 8.00
+        case "Sur":
+            tarifa = 4.00 if peso <= 5 else 7.00
+        case "Centro":
+            tarifa = 3.00 if peso <= 5 else 6.00
+        case _:
+            return "Zona no reconocida"
+    costo = peso * tarifa
+    return f"Peso: {peso}kg | Zona: {zona} | Tarifa: ${tarifa}/kg → Total: ${costo:.2f}"
+
+print(calcular_envio(3, "Norte"))
+print(calcular_envio(7, "Sur"))
+print(calcular_envio(2, "Centro"))
+
+# -------------------------------------------------------
+
+# Ejercicio 28: Piedra, Papel o Tijera
+print("\n" + "=" * 50)
+print("Ejercicio 28: Piedra, Papel o Tijera")
+print("=" * 50)
+
+jugador1 = "Piedra"
+jugador2 = "Tijera"
+
+if jugador1 == jugador2:
+    resultado = "¡Empate!"
+elif (jugador1 == "Piedra" and jugador2 == "Tijera") or \
+     (jugador1 == "Tijera" and jugador2 == "Papel") or \
+     (jugador1 == "Papel" and jugador2 == "Piedra"):
+    resultado = "¡Gana Jugador 1!"
+else:
+    resultado = "¡Gana Jugador 2!"
+
+print(f"Jugador 1: {jugador1} | Jugador 2: {jugador2}")
+print(resultado)
+
+# -------------------------------------------------------
+
+# Ejercicio 29: Calculadora de Impuestos Progresiva
+print("\n" + "=" * 50)
+print("Ejercicio 29: Impuestos Progresivos")
+print("=" * 50)
+
+def calcular_salario_neto(salario_bruto):
+    if salario_bruto < 1500:
+        impuesto = 0
+    elif salario_bruto <= 3000:
+        impuesto = (salario_bruto - 1500) * 0.10
+    else:
+        impuesto = (salario_bruto - 3000) * 0.20
+    salario_neto = salario_bruto - impuesto
+    return f"Bruto: ${salario_bruto:.2f} | Impuesto: ${impuesto:.2f} | Neto: ${salario_neto:.2f}"
+
+print(calcular_salario_neto(1000))
+print(calcular_salario_neto(2000))
+print(calcular_salario_neto(4000))
+
+# -------------------------------------------------------
+
+# Ejercicio 30: Evaluador de Desempeño de Empleados
+print("\n" + "=" * 50)
+print("Ejercicio 30: Evaluador de Desempeño")
+print("=" * 50)
+
+ventas_mes = 60
+asistencia_perfecta = True
+
+if ventas_mes > 50 and asistencia_perfecta:
+    bono = "Premium"
+elif ventas_mes > 50 or asistencia_perfecta:
+    bono = "Estándar"
+else:
+    bono = "Sin bono"
+
+print(f"Ventas: {ventas_mes} unidades | Asistencia perfecta: {asistencia_perfecta}")
+print(f"Resultado: Bono {bono}")
